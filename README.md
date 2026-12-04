@@ -124,8 +124,8 @@ Install the following before running the application:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/expense-tracker-api.git
-cd expense-tracker-api
+git clone https://github.com/YOUR_USERNAME/expense-tracker.git
+cd expense-tracker
 ```
 
 ### 2. Create a virtual environment
